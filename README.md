@@ -8,8 +8,6 @@ I'm sharing these with my batchmates now. The idea is that by the time the next 
 
 One folder per course. All the PDFs for that course are inside it.
 
-Currently: Semester 1 notes, starting with IICT. More courses coming.
-
 ## Please read this
 
 Most of these notes were made with AI help, using our course slides. They're meant for quick revision, not to replace your slides. They can have mistakes, so check anything important (numericals, formulas, code) against the official material.
